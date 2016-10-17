@@ -93,4 +93,6 @@ After you've performed the one-time setup steps above, here's what you need to d
 
 * Back in the "edit" screen for your tag where you added release notes, click on "Attach binaries", and attach `build/libs/picard.jar` from your Picard clone.
 
-* Now with both release notes and a binary added to your tag on github, click "publish release" on the tag editing screen.
+* Now with both release notes and a binary added to your tag on github, click "publish release" on the tag editing screen. 
+
+* Go to [https://github.com/broadinstitute/picard/releases](https://github.com/broadinstitute/picard/releases) and verify that everything looks ok, and also check that the release has shown up at [maven.org](maven.org).
