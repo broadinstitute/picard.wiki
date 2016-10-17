@@ -69,7 +69,7 @@ After you've performed the one-time setup steps above, here's what you need to d
 
 * Run `./gradlew uploadArchives -Drelease=true`. This builds the release and uploads it to sonatype's staging area.
 
-* Go to [https://oss.sonatype.org/#stagingRepositories]https://oss.sonatype.org/#stagingRepositories), logging in if necessary. If you don't see anything, click "refresh".
+* Go to [https://oss.sonatype.org/#stagingRepositories](https://oss.sonatype.org/#stagingRepositories), logging in if necessary. If you don't see anything, click "refresh".
 
 * Find the release you just uploaded. It will probably be at the bottom with a name like `comgithubbroadinstitute-1027`, with your user ID listed as owner.
 
