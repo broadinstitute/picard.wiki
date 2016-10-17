@@ -81,6 +81,12 @@ After you've performed the one-time setup steps above, here's what you need to d
 
 * Use this time to write release notes. Click on your new tag at [https://github.com/broadinstitute/picard/releases](https://github.com/broadinstitute/picard/releases), then click "edit", then make a list of the major changes since the last release.
 
-    * Again, a good way to examine the changes that have occurred since the last release is to go to https://github.com/broadinstitute/picard/releases and click on the `X commits to master since this release` link for the previous release.
+    * A good way to quickly auto-generate markdown-formatted release notes is with a command like this:
+
+        ```
+        git log --pretty=oneline PREVIOUS_VERSION..NEW_VERSION | grep -v "Merge pull request" | awk '{ $1=""; print "* " $0; }'
+        ```
+
+        Replacing `PREVIOUS_VERSION` and `NEW_VERSION` with the previous and current tags.
 
 
