@@ -77,7 +77,7 @@ After you've performed the one-time setup steps above, here's what you need to d
 
 * Select your release again and click "release". Select the box to "automatically drop" in the pop-up confirmation dialog.
 
-* Wait ~30 minutes for the maven central release to happen. Once it happens, it will show up on [http://maven.org](http://maven.org)
+* Wait ~30-60 minutes for the maven central release to happen. Once it happens, it will show up on [http://maven.org](http://maven.org)
 
 * Use this time to write release notes. Click on your new tag at [https://github.com/broadinstitute/picard/releases](https://github.com/broadinstitute/picard/releases), then click "edit", then add a list of the major changes since the last release. Don't click "publish release" just yet.
 
