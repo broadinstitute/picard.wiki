@@ -79,9 +79,9 @@ After you've performed the one-time setup steps above, here's what you need to d
 
 * Wait ~30 minutes for the maven central release to happen. Once it happens, it will show up on [maven.org](maven.org)
 
-* Use this time to write release notes. Click on your new tag at [https://github.com/broadinstitute/picard/releases](https://github.com/broadinstitute/picard/releases), then click "edit", then make a list of the major changes since the last release.
+* Use this time to write release notes. Click on your new tag at [https://github.com/broadinstitute/picard/releases](https://github.com/broadinstitute/picard/releases), then click "edit", then make a list of the major changes since the last release. Don't click "publish release" just yet.
 
-    * A good way to quickly auto-generate markdown-formatted release notes is with a command like this:
+    * A good way to quickly auto-generate markdown-formatted release notes is with this command:
 
         ```
         git log --pretty=oneline PREVIOUS_VERSION..NEW_VERSION | grep -v "Merge pull request" | awk '{ $1=""; print "* " $0; }'
@@ -89,4 +89,8 @@ After you've performed the one-time setup steps above, here's what you need to d
 
         Replacing `PREVIOUS_VERSION` and `NEW_VERSION` with the previous and current tags.
 
+* In your Picard git clone, run `./gradlew clean shadowJar`.
 
+* Back in the "edit" screen for your tag where you added release notes, click on "Attach binaries", and attach `build/libs/picard.jar` from your Picard clone.
+
+* Now with both release notes and a binary added to your tag on github, click "publish release" on the tag editing screen.
