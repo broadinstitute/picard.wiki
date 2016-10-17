@@ -8,7 +8,7 @@ In order to be able to release Picard, you first need to perform the following o
 
     * Check whether your sonatype account already has `Deploy and UI Upload` permissions for repo target `com.github.broadinstitute` by going to [https://oss.sonatype.org/#stagingProfiles](https://oss.sonatype.org/#stagingProfiles) while logged in.
 
-    * If you don't have `Deploy and UI Upload` permissions for `com.github.broadinstitute`, you need to request it. Ask someone who already has deployment permission to open a ticket on your behalf at [https://issues.sonatype.org](https://issues.sonatype.org) requesting permissions for you, and comment on the ticket yourself from your sonatype account once it's opened.
+    * If you don't have `Deploy and UI Upload` permissions for `com.github.broadinstitute`, you need to request them. Ask someone who already has deployment permission to open a ticket on your behalf at [https://issues.sonatype.org](https://issues.sonatype.org) requesting permissions for you, and comment on the ticket yourself from your sonatype account once it's opened.
 
 * Set up your signing keys
 
