@@ -96,3 +96,5 @@ After you've performed the one-time setup steps above, here's what you need to d
 * Now with both release notes and a binary added to your tag on github, click "publish release" on the tag editing screen. 
 
 * Go to [https://github.com/broadinstitute/picard/releases](https://github.com/broadinstitute/picard/releases) and verify that everything looks ok, and also check that the release has shown up at [http://maven.org](http://maven.org).
+
+* Finally, run `./gradlew updateGhPages` to publish updated documentation to [https://broadinstitute.github.io/picard/](https://broadinstitute.github.io/picard/)
