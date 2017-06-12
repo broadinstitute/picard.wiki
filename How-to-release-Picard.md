@@ -97,4 +97,12 @@ After you've performed the one-time setup steps above, here's what you need to d
 
 * Go to [https://github.com/broadinstitute/picard/releases](https://github.com/broadinstitute/picard/releases) and verify that everything looks ok, and also check that the release has shown up at [http://maven.org](http://maven.org).
 
+* Once the release is available on the github releases page, ssh into picard02 and run:
+
+  ```bash
+  sudo -u picard -i /seq/pipeline/gppipeline-devtools/current/release_picard_public NEW_VERSION
+  ```
+
+  Replacing `NEW_VERSION` with the new version number.
+
 * Finally, run `./gradlew updateGhPages` to publish updated documentation to [https://broadinstitute.github.io/picard/](https://broadinstitute.github.io/picard/)
