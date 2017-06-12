@@ -47,6 +47,14 @@ In order to be able to release Picard, you first need to perform the following o
 
     * Save the file.
 
+* Ensure you have sudo access to picard on picard02.
+
+    * ssh to picard02
+
+    * `sudo -u picard -i echo ok` should print `ok`.
+
+    * If you don't have access, contact one of the other picard developers for more information.
+
 ## Releasing Picard
 
 After you've performed the one-time setup steps above, here's what you need to do each time you want to release Picard:
