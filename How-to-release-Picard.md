@@ -29,7 +29,7 @@ In order to be able to release Picard, you first need to perform the following o
 
     * Take note of the path to your **secret** keyring file (eg., `/Users/YOUR_USERNAME/.gnupg/secring.gpg`) and the **public** key id (`4C1B2A36` in this case).
 
-    * Publish your public key by running `gpg --keyserver hkp://pool.sks-keyservers.net --send-keys YOUR_PUBLIC_KEY_ID`, replacing `YOUR_PUBLIC_KEY_ID` with the key ID for your public key noted above (`4C1B2A36` in the example). **NOTE: there'll also be a pre-existing GPGTools public key that comes with the software. Instead, you want to publish your new public key you created. 
+    * Publish your public key by running `gpg --keyserver hkp://pool.sks-keyservers.net --send-keys YOUR_PUBLIC_KEY_ID`, replacing `YOUR_PUBLIC_KEY_ID` with the key ID for your public key noted above (`4C1B2A36` in the example). **NOTE: there'll also be a pre-existing GPGTools public key that comes with the software. Instead, you want to use/publish your new public key you created (here, and in properties below). 
 
 * Set up your credentials in gradle
 
