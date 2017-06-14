@@ -29,7 +29,7 @@ In order to be able to release Picard, you first need to perform the following o
 
     * Take note of the path to your **secret** keyring file (eg., `/Users/YOUR_USERNAME/.gnupg/secring.gpg`) and the **public** key id (`4C1B2A36` in this case).
 
-    * Publish your public key by running `gpg --keyserver hkp://pool.sks-keyservers.net --send-keys YOUR_PUBLIC_KEY_ID`, replacing `YOUR_PUBLIC_KEY_ID` with the key ID for your public key noted above (`4C1B2A36` in the example).
+    * Publish your public key by running `gpg --keyserver hkp://pool.sks-keyservers.net --send-keys YOUR_PUBLIC_KEY_ID`, replacing `YOUR_PUBLIC_KEY_ID` with the key ID for your public key noted above (`4C1B2A36` in the example). **NOTE: there'll also be a pre-existing GPGTools public key that comes with the software. Instead, you want to publish your new public key you created. 
 
 * Set up your credentials in gradle
 
@@ -71,7 +71,7 @@ After you've performed the one-time setup steps above, here's what you need to d
 
     * A good way to examine the changes that have occurred since the last release is to go to [https://github.com/broadinstitute/picard/releases](https://github.com/broadinstitute/picard/releases) and click on the `X commits to master since this release` link for the most recent release.
 
-* Tag the release by running `git tag -a VERSION_NUMBER`, where `VERSION_NUMBER` is the version you've chosen for the new release (eg., `2.6.1`). Your text editor will pop up and ask you to write a commit message for the new tag. After doing so, save and then exit. `git describe` should now print the new version.
+* Tag the release by running `git tag -a VERSION_NUMBER`, where `VERSION_NUMBER` is the version you've chosen for the new release (eg., `2.6.1`). Your text editor will pop up and ask you to write a commit message for the new tag. (This can just be the release number for now). After doing so, save and then exit. `git describe` should now print the new version.
 
 * Push the new tag by running `git push origin VERSION_NUMBER`, where `VERSION_NUMBER` is the tag you just created (for example, `git push origin 2.6.1`).
 
