@@ -10,7 +10,7 @@ By default, traditional Picard syntax is used; to opt-in for Barclay style eithe
 
 ## Source Code Changes and Migration
 
-Some Barclay argument annotations have changed, and some are the same as before. This table shows the mapping:
+The names of some of the Barclay argument annotations are different than the Picard names, and some are the same. This table shows the mapping:
 
 | Picard Annotation | Barclay Annotation |
 |---|---|
@@ -49,7 +49,7 @@ For example, to make the REFERENCE_SEQUENCE argument required, simply override t
 
 ## Running Tests
 
-All Picard tests are currently written using Picard syntax. In order to prevent regressions related to the use of the Barclay syntax, the gradle task "test" runs all of the Picard tests twice; once using the Picard syntax, and once using the Barclay CLP and syntax. (In order to do the latter, the test command lines are automatically translated to Barclay syntax). There are also separate tasks to run the tests only with one or the other syntax (barclayTest/legacyTest).
+All Picard tests are currently written using Picard command line syntax. In order to prevent regressions related to the use of the Barclay syntax, the gradle task "test" runs all of the Picard tests twice; once using the Picard syntax, and once using the Barclay CLP and syntax. (In order to do the latter, the test command lines are automatically translated to Barclay syntax). There are also separate tasks to run the tests only with one or the other syntax (barclayTest/legacyTest).
 
 Running one or more tests in IntelliJ only runs the tests with the default Picard syntax. In the event that a tests succeeds in IntelliJ, but fails when the gradle test task is run (i.e., when the PR is pushed), you can run/debug the test using the Barclay parser in IntelliJ by adding the following system properties to the IntelliJ configuration for the test (Run/Edit Configuration/JDK Settings/VM Options...):
 
