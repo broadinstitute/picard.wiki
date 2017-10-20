@@ -13,6 +13,12 @@ In order to be able to release Picard, you first need to perform the following o
 * Set up your signing keys
 
     * Download GnuPG from [http://www.gnupg.org/download/](http://www.gnupg.org/download/) if you don't already have it installed.
+    * Depending on your set-up you may need to add the equivalent of the following two lines to your shell configuration file (e.g. .bashrc if using bash) so that you can input the key protecting passphrase whenever the gpg agent requests it: 
+      ```
+      GPG_TTY=$(tty)
+      export GPG_TTY
+      ```
+      You may also need to restart the agent process (`gpg-agent`) if it was already up-and-running at the time you edit this file.
 
     * Run `gpg --gen-key` to generate a new keypair (*NOTE: on some systems, the `gpg` command will be `gpg1` or `gpg2`*). Select the default values when asked for the kind and the size of the keys, and be sure to specify a passphrase for the keypair.
 
