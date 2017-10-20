@@ -27,7 +27,7 @@ In order to be able to release Picard, you first need to perform the following o
         sub   4096R/26A37141 2016-05-17
         ```
 
-    * Take note of the path to your **secret** keyring file (eg., `/Users/YOUR_USERNAME/.gnupg/secring.gpg`) and the **public** key id (`4C1B2A36` in this case). Notice that GnuGP 2.1 and later version have changed the way they store secret keys (to individual files under ~/.gnupg/private-keys-v1.d) and so you will need to export these into the old `secring.gpg` format using the following command: `gpg --export-secret-keys > ~/.gnupg/secring.gpg`.
+    * Take note of the path to your **secret** keyring file (eg., `/Users/YOUR_USERNAME/.gnupg/secring.gpg`) and the **public** key id (`4C1B2A36` in this case). <p>*NOTE*: GnuGP 2.1 and later versions have changed the way they store secret keys (to individual files under ~/.gnupg/private-keys-v1.d) and so you will need to export these into the old `secring.gpg` format using the following command: `gpg --export-secret-keys > ~/.gnupg/secring.gpg`.</p>
 
     * Publish your public key by running `gpg --keyserver hkp://pool.sks-keyservers.net --send-keys YOUR_PUBLIC_KEY_ID`, replacing `YOUR_PUBLIC_KEY_ID` with the key ID for your public key noted above (`4C1B2A36` in the example). **NOTE: there'll also be a pre-existing GPGTools public key that comes with the software. Instead, you want to use/publish your new public key you created (here, and in properties below). 
 
