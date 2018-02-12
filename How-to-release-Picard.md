@@ -119,4 +119,6 @@ After you've performed the one-time setup steps above, here's what you need to d
 
   Replacing `NEW_VERSION` with the new version number.
 
-* Finally, run `./gradlew updateGhPages` to publish updated documentation to [https://broadinstitute.github.io/picard/](https://broadinstitute.github.io/picard/). Note: this Picard docgen task is being replaced with a Barclay docgen task (coming soon)- in the meantime we will not be able to update the online doc (see @cnorman and @vdauwera)
+* Finally, run `./gradlew updateGhPages` to publish updated documentation to [https://broadinstitute.github.io/picard/](https://broadinstitute.github.io/picard/). 
+
+* Update the picard version in picard-private's build.gradle, and release picard-private
