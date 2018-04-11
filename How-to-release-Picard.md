@@ -119,6 +119,8 @@ After you've performed the one-time setup steps above, here's what you need to d
 
   Replacing `NEW_VERSION` with the new version number.
 
+* Run `./build_push_docker.sh VERSION_NUMBER` where `VERSION_NUMBER` is the tag being released. 
+
 * Finally, run `./gradlew updateGhPages` to publish updated documentation to [https://broadinstitute.github.io/picard/](https://broadinstitute.github.io/picard/). 
 
 * Update the picard version in picard-private's build.gradle, and release picard-private
