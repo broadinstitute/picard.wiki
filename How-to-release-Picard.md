@@ -119,7 +119,7 @@ After you've performed the one-time setup steps above, here's what you need to d
 
   Replacing `NEW_VERSION` with the new version number.
 
-* Run `./build_push_docker.sh VERSION_NUMBER` where `VERSION_NUMBER` is the tag being released. 
+* Run `./build_push_docker.sh VERSION_NUMBER` where `VERSION_NUMBER` is the tag being released. If fails pushing at very end run: docker push us.gcr.io/broad-gotc-prod/picard-cloud:NEW_VERSION
 
 * Finally, run `./gradlew updateGhPages` to publish updated documentation to [https://broadinstitute.github.io/picard/](https://broadinstitute.github.io/picard/). 
 
