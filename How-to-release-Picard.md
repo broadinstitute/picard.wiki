@@ -103,7 +103,7 @@ After you've performed the one-time setup steps above, here's what you need to d
 
         Replacing `PREVIOUS_VERSION` and `NEW_VERSION` with the previous and current tags.
 
-* In your Picard git clone, run `./gradlew clean shadowJar cloudJar`.
+* In your Picard git clone, run `./gradlew -Drelease=true clean shadowJar cloudJar`.
 
 * Back in the "edit" screen for your tag where you added release notes, click on "Attach binaries", and attach `build/libs/picard.jar` and `build/libs/picardcloud.jar` from your Picard clone.
 
