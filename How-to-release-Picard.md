@@ -93,7 +93,7 @@ After you've performed the one-time setup steps above, here's what you need to d
 
 * Wait ~30-180 minutes for the maven central release to happen. Once it happens, it will show up on [https://search.maven.org/](https://search.maven.org/).  Due to caching on maven's website it's often available by directly navigating to the coordinates sooner than it shows up in search.
 
-* Use this time to write release notes. Click on your new tag at [https://github.com/broadinstitute/picard/releases](https://github.com/broadinstitute/picard/releases), then click "edit", then add a list of the major changes since the last release. Don't click "publish release" just yet.
+* Use this time to write release notes. Click on your new tag at [https://github.com/broadinstitute/picard/tags](https://github.com/broadinstitute/picard/tags), then click "Create release from tag", then add a list of the major changes since the last release. Don't click "publish release" just yet.
 
     * A good way to quickly auto-generate markdown-formatted release notes is with this command:
 
