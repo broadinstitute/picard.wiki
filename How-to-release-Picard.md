@@ -86,7 +86,7 @@ After you've performed the one-time setup steps above, here's what you need to d
 
 * Push the new tag by running `git push origin VERSION_NUMBER`, where `VERSION_NUMBER` is the tag you just created (for example, `git push origin 2.6.1`).
 
-* Run `./gradlew uploadArchives -Drelease=true`. This builds the release and uploads it to sonatype's staging area.
+* Run `./gradlew publish -Drelease=true`. This builds the release and uploads it to sonatype's staging area.
 
 * Go to [https://oss.sonatype.org/#stagingRepositories](https://oss.sonatype.org/#stagingRepositories), logging in if necessary. If you don't see anything, click "refresh".
 
