@@ -10,13 +10,18 @@ We have tested with the [Adoptium](https://adoptium.net/) JDK known as [temurin]
 
 ## IntelliJ:
 
-There are 3 places in IntelliJ where you may need to make changes.
+There are several settings in IntelliJ where you may need to make changes.
 
 1) Project structure:
 
+Make sure the "SDKs" section includes your JDK:
+
+<img width="1016" alt="Screen Shot 2023-02-14 at 2 21 59 PM" src="https://user-images.githubusercontent.com/10062863/218836702-e627c950-97ef-4442-b9af-9ec9b4e7e961.png">
+
+
 Go to File/Project Structure, then choose “Project” under “Project Settings”. You’ll need to update both “SDK”  (point to your local Java 17 JDK), and “Language Level” (choose "17 - Sealed types, always strict floating point semantics"):
 
-<img width="869" alt="Screen Shot 2023-02-14 at 2 10 01 PM" src="https://user-images.githubusercontent.com/10062863/218834037-279b84bb-502f-44fa-b2aa-324390498763.png">
+<img width="868" alt="Screen Shot 2023-02-14 at 2 20 29 PM" src="https://user-images.githubusercontent.com/10062863/218836110-a2b50b8c-e328-4c1c-b460-329a3be7819b.png">
 
 2) Java plugin:
 
