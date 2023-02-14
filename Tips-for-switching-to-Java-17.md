@@ -1,6 +1,6 @@
 ## Java 17
 
-Picard now requires Java 17 to both build and run, so you’ll need to install a version 17 JDK. I’d recommend using “brew” to install JDKs on Macs, and “jenv” to manage changin between Java versions on the command line - this is handy if you need to switch between projects that use different versions of Java).
+Picard now requires Java 17 to both build and run, so you’ll need to install a version 17 JDK. I’d recommend using “brew” to install JDKs on Macs, and “jenv” to manage changing between Java versions on the command line - this is handy if you need to switch between projects that use different versions of Java).
 
 We have tested with the [Adoptium](https://adoptium.net/) JDK known as [temurin](https://projects.eclipse.org/projects/adoptium.temurin). To install temurin with brew, do:
 
@@ -12,18 +12,17 @@ We have tested with the [Adoptium](https://adoptium.net/) JDK known as [temurin]
 
 There are several settings in IntelliJ where you may need to make changes.
 
-1) Project structure:
+### 1) Project structure:
 
-Make sure the "SDKs" section includes your JDK:
+Go to File/Project Structure. Make sure the "SDKs" section includes your version 17 JDK:
 
 <img width="1016" alt="Screen Shot 2023-02-14 at 2 21 59 PM" src="https://user-images.githubusercontent.com/10062863/218836702-e627c950-97ef-4442-b9af-9ec9b4e7e961.png">
 
-
-Go to File/Project Structure, then choose “Project” under “Project Settings”. You’ll need to update both “SDK”  (point to your local Java 17 JDK), and “Language Level” (choose "17 - Sealed types, always strict floating point semantics"):
+Then choose “Project” under “Project Settings”. You’ll need to update both “SDK”  (point to your local Java 17 JDK), and “Language Level” (choose "17 - Sealed types, always strict floating point semantics"):
 
 <img width="868" alt="Screen Shot 2023-02-14 at 2 20 29 PM" src="https://user-images.githubusercontent.com/10062863/218836110-a2b50b8c-e328-4c1c-b460-329a3be7819b.png">
 
-2) Java plugin:
+### 2) Java plugin:
 
 Go to Preferences/Build Execution Deployment/Compile/Java Compile:
 
@@ -31,7 +30,7 @@ Go to Preferences/Build Execution Deployment/Compile/Java Compile:
 
 Set the "project bytecode version" to 17.
 
-3) Gradle plugin:
+### 3) Gradle plugin:
 
 Go to Preferences/Build Execution Deployment/Build Tools/Gradle. Update the “Gradle JVM” to use a Java 17 JVM. If you don’t do this, you may get errors when refreshing build.gradle.
 
