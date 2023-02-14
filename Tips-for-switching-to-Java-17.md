@@ -24,7 +24,7 @@ Then choose “Project” under “Project Settings”. You’ll need to update 
 
 ### 2) Java plugin:
 
-Go to Preferences/Build Execution Deployment/Compile/Java Compile:
+Go to Preferences/Build Execution Deployment/Compile/Java Compiler:
 
 <img width="961" alt="Screen Shot 2023-02-14 at 2 14 13 PM" src="https://user-images.githubusercontent.com/10062863/218834860-6e6826cf-159c-422e-9fa3-f875232bdf52.png">
 
