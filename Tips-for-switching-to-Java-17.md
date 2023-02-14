@@ -24,7 +24,7 @@ Then choose “Project” under “Project Settings”. You’ll need to update 
 
 ### 2) Java plugin:
 
-Go to Preferences/Build Execution Deployment/Compile/Java Compiler:
+Go to Preferences/Build, Execution, Deployment/Compiler/Java Compiler:
 
 <img width="961" alt="Screen Shot 2023-02-14 at 2 14 13 PM" src="https://user-images.githubusercontent.com/10062863/218834860-6e6826cf-159c-422e-9fa3-f875232bdf52.png">
 
@@ -32,7 +32,7 @@ Set the "project bytecode version" to 17.
 
 ### 3) Gradle plugin:
 
-Go to Preferences/Build Execution Deployment/Build Tools/Gradle. Update the “Gradle JVM” to use a Java 17 JVM. If you don’t do this, you may get errors when refreshing build.gradle.
+Go to Preferences/Build, Execution, Deployment/Build Tools/Gradle. Update the “Gradle JVM” to use a Java 17 JVM. If you don’t do this, you may get errors when refreshing build.gradle.
 
 <img width="1000" alt="Screen Shot 2023-02-14 at 2 15 51 PM" src="https://user-images.githubusercontent.com/10062863/218835212-3e1f6163-a609-4da1-b4aa-5dc12cbbc105.png">
 
