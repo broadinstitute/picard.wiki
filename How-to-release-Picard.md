@@ -82,7 +82,7 @@ After you've performed the one-time setup steps above, here's what you need to d
 
     * A good way to examine the changes that have occurred since the last release is to go to [https://github.com/broadinstitute/picard/releases](https://github.com/broadinstitute/picard/releases) and click on the `X commits to master since this release` link for the most recent release.
 
-* Tag the release by running `git tag -a VERSION_NUMBER`, where `VERSION_NUMBER` is the version you've chosen for the new release (eg., `2.6.1`). Your text editor will pop up and ask you to write a commit message for the new tag. (This can just be the release number for now). After doing so, save and then exit. `git describe` should now print the new version.
+* Tag the release by running `git tag -sa VERSION_NUMBER`, where `VERSION_NUMBER` is the version you've chosen for the new release (eg., `2.6.1`). Your text editor will pop up and ask you to write a commit message for the new tag. (This can just be the release number for now). After doing so, save and then exit. `git describe` should now print the new version.
 
 * Push the new tag by running `git push origin VERSION_NUMBER`, where `VERSION_NUMBER` is the tag you just created (for example, `git push origin 2.6.1`).
 
